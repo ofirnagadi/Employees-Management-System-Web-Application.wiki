@@ -1,7 +1,8 @@
 # Welcome to the Employees Management System project!
 
 ## About The Project
-This is the final project of Bs.c software engineering bachelor degree at [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
+This is the final project of Bs.c software engineering bachelor degree at<br/>
+[Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.<br/>
 The goal of the project is to develop employees management system WEB application for "Goshen security services" by their demands and specification.
 
 ## Project Documents:
