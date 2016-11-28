@@ -1,4 +1,5 @@
-# Welcome to the Employees Management System project!
+# Welcome to the EMS project!
+### Employees Management System - WEB Application
 
 ## About The Project
 This is the final project of Bs.c software engineering bachelor degree at<br/>
