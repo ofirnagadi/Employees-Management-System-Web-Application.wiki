@@ -1,4 +1,4 @@
-# Welcome to the EMS project!
+## Welcome to the EMS project!
 ### Employees Management System - WEB Application
 
 ## About The Project
